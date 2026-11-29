@@ -15,7 +15,7 @@ public class Minimum : MonoBehaviour
                 for (int z = 0; z <= 10; z++)
                 {
                     int d1 = (x * 1 + y * 1 + z * 0 + 10) % 10;
-                    int d2 = (x * (-1) + y * 0 + z * 1 + 10) % 10;
+                    int d2 = (x * (-1) + y * 0 + z * 2 + 10) % 10;
                     int d3 = (x * 2 + y * 2 + z * (-1) + 10) % 10;
 
                     if (d1 == 5 && d2 == 5 && d3 == 5)
